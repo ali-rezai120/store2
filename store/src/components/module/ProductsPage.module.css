@@ -1,0 +1,124 @@
+.search h1 {
+  margin-bottom: 15px;
+}
+
+.search input {
+  width: 250px;
+  padding: 10px;
+  border: 1px solid silver;
+  border-radius: 5px;
+  color: var(--color-primary);
+  font-size: 1rem;
+}
+
+.search button {
+  padding: 10px;
+  border-radius: 5px;
+  margin-left: 10px;
+  border: none;
+  background-color: var(--color-primary);
+  color: #fff;
+  cursor: pointer;
+  font-size: 1rem;
+  vertical-align: -1px;
+  transition: all 0.2s ease-in;
+}
+
+.search button:hover {
+  background-color: var(--color-secondary);
+  color: var(--color-primary);
+}
+
+.products {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  margin-top: 80px;
+  width: 100%;
+}
+
+.products svg {
+  margin: auto;
+}
+
+.products .product {
+  background-color: #fff;
+  width: 250px;
+  margin-bottom: 20px;
+  padding: 15px;
+  border-radius: 10px;
+  position: relative;
+}
+
+img {
+  width: 220px;
+  height: 220px;
+  margin: 50px 0 40px;
+}
+
+h4 {
+  color: var(--color-primary);
+}
+
+.products .price {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 30px 0 10px;
+}
+
+.products .price p {
+  color: gray;
+  font-weight: 600;
+}
+
+.products .price button {
+  color: var(--color-primary);
+  background-color: var(--color-secondary);
+  border: none;
+  padding: 5px 10px;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: all 0.2s ease-in;
+}
+
+.products .price button svg {
+  vertical-align: -2px;
+  margin-left: 5px;
+}
+
+.products .price button:hover {
+  color: #fff;
+  background-color: var(--color-primary);
+}
+
+.products .rate {
+  position: absolute;
+  top: 15px;
+  background-color: var(--color-warning);
+  color: var(--color-background);
+  padding: 5px;
+  border-radius: 5px;
+  font-size: 0.9rem;
+}
+
+.products .rate svg {
+  vertical-align: -1px;
+  margin-right: 5px;
+}
+
+.products .count {
+  position: absolute;
+  top: 15px;
+  right: 15px;
+  background-color: var(--color-background);
+  color: var(--color-error);
+  padding: 5px;
+  border-radius: 5px;
+  font-size: 0.9rem;
+}
+
+.products .count svg {
+  vertical-align: -1px;
+  margin-right: 5px;
+}

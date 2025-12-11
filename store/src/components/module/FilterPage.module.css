@@ -1,0 +1,41 @@
+.container {
+    display: flex;
+    margin: 80px 0 40px;
+}
+
+.filter {
+    padding: 20px;
+    background-color: #fff;
+    margin-left: 20px;
+    height: fit-content;
+    border-radius: 10px;
+}
+
+.filter div {
+    width: 200px;
+    display: flex;
+    align-items: center;
+    margin-bottom: 20px;
+    color: var(--color-primary);
+}
+
+.filter p {
+    margin-left: 20px;
+}
+
+.filter li {
+    list-style: none;
+    padding: 10px 0;
+    cursor: pointer;
+}
+
+.filter li:hover {
+    color: var(--color-primary);
+}
+
+.filter .selected {
+    background-color: var(--color-secondary);
+    color: var(--color-primary);
+    padding: 10px;
+    border-radius: 5px;
+}
